@@ -15,7 +15,7 @@ from dotenv import load_dotenv
 load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
 
 HF_API_TOKEN = os.getenv("HF_API_TOKEN")
-MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
+MODEL = "Qwen/Qwen2.5-7B-Instruct"
 API_URL = (
     f"https://router.huggingface.co/v1/chat/completions"
 )

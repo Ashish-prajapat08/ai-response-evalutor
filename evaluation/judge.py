@@ -34,7 +34,7 @@ OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 HF_API_TOKEN = os.getenv("HF_API_TOKEN")
 
 FRONTIER_MODEL = "gpt-4o"
-OSS_MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
+OSS_MODEL = "Qwen/Qwen2.5-7B-Instruct"
 JUDGE_MODEL = "gpt-4o"
 
 HF_API_URL = (
